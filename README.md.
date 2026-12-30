@@ -1,0 +1,23 @@
+
+# WorkIA MCP
+
+Conector oficial da WorkIA baseado no Model Context Protocol (MCP).
+
+## Sobre
+
+O WorkIA MCP tem como objetivo permitir que aplicativos e agentes de inteligência artificial utilizem funcionalidades da WorkIA por meio de uma integração padronizada.
+
+## Objetivos
+
+- Disponibilizar ferramentas da WorkIA.
+- Permitir integração com aplicativos compatíveis com MCP.
+- Facilitar a comunicação entre sistemas de inteligência artificial.
+- Expandir o ecossistema Network Studio.
+
+## Status
+
+Projeto em desenvolvimento.
+
+## Desenvolvido por
+
+Network Studio
